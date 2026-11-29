@@ -68,3 +68,19 @@ If you prefer to run your own instance instead of using the 1-click invite link:
    {
      "token": "YOUR_DISCORD_BOT_TOKEN_HERE"
    }
+   ```
+   - *Cloud host tip (FPS.ms, Railway, etc.):* You can set `DISCORD_TOKEN` as an environment variable instead.
+3. Install `discord.py` and start the bot:
+   - `pip install -r requirements.txt`
+   - `python bot.py`
+4. Server roster files (`data/{guild_id}.json`) are created automatically on startup.
+
+### Step 3: Configure Your Server in Discord
+Once the bot is online in your server, run **`/setup`** to pick your announcement channel and Captain role, then populate your roster with **`/bulk_add`** or **`/add`**.
+
+---
+
+## Policies & License
+- [Terms of Service](TERMS.md)
+- [Privacy Policy](PRIVACY.md)
+- Licensed under the [MIT License](LICENSE)
