@@ -1,0 +1,6 @@
+config.json
+roster.json
+roster_backup.json
+__pycache__/
+*.pyc
+.env
