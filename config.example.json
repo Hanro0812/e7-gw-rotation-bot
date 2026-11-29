@@ -1,0 +1,6 @@
+{
+  "token": "PASTE_YOUR_DISCORD_BOT_TOKEN_HERE",
+  "channel_id": "PASTE_YOUR_ROTATION_CHANNEL_ID_HERE",
+  "guild_id": "PASTE_YOUR_DISCORD_SERVER_ID_HERE",
+  "captain_role": "Captain"
+}
