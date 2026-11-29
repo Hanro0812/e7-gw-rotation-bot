@@ -1,6 +1,6 @@
 # Epic Seven Guild War Rotation Bot
 
-A verified, open-source Discord bot that automates weekly conveyor-belt fortress defense rotations (**Small Towers -> Defense Towers (2 weeks) -> Stronghold (1 week)**) across **Domino**, **Crown**, and **Log** fortresses.
+A open-source Discord bot that automates weekly conveyor-belt fortress defense rotations (**Small Towers -> Defense Towers (2 weeks) -> Stronghold (1 week)**) across **Domino**, **Crown**, and **Log** fortresses.
 
 ## Quick Start: 1-Click Invite (No Hosting Required)
 
